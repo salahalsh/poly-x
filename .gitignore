@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Model binaries (too large for GitHub)
+*.joblib
+*.pkl
+*.h5
+*.pt
+*.bin
+
+# Training data (reference Zenodo DOI instead)
+*.csv
+# ...but the archived analysis outputs ARE the evidence for every table
+# and figure in the paper, so they are tracked deliberately.
+!paper/outputs/**/*.csv
+!poly_x/data/*.csv
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated figures (paper/analysis/s09_figures.py regenerates them)
+paper/figures/*.png
+paper/figures/*.pdf
+
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.out
+*.spl
+*.synctex.gz
